@@ -8,32 +8,30 @@
 [![Platform](https://img.shields.io/badge/Platform-Android%208.0%2B-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://github.com/raoprime/noro/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/raoprime/noro/total?style=for-the-badge)](https://github.com/raoprime/noro/releases)
 
-**[Download Noro v9.7 (APK)](https://github.com/raoprime/noro/releases/download/v9.7/Noro-9.7-Live.apk)**
+**[Download Noro v9.8 (APK)](https://github.com/raoprime/noro/releases/download/v9.8/Noro-9.8-Live.apk)**
 
 </div>
 
 ---
 
-## Latest Release — v9.7
+## Latest Release — v9.8
 
 | Field | Value |
 | --- | --- |
-| **Version** | 9.7 (`versionCode 136`) |
-| **File** | `Noro-9.7-Live.apk` |
+| **Version** | 9.8 (`versionCode 137`) |
+| **File** | `Noro-9.8-Live.apk` |
 | **Size** | 25.4 MB |
 | **Android** | 8.0+ (API 26+) |
-| **SHA-256** | `C20B6E61C9FC25287BDE96684B05380EA803FAAA1009B7BAC0FC63023A59CCC8` |
+| **SHA-256** | `F49EBF1582E495F272003B047C2C236DA9AED933031DE0CC87D5633F7FA402F1` |
 
 ### What's New
-- **Simple, Friendly Admin Panel:** rebuilt from scratch with clean plain-English sections — live Firestore user counts (search & block/unblock), support tickets (resolve), live remote config status, and a 1-tap Maintenance toggle.
-- **Separate Admin-Only Update Channel:** future Admin Panel updates publish solely to `admin-app.json` for admin accounts without pushing updates to regular users.
-- **Balanced App-Wide Liquid Glass:** removed excessive brightness/glare in Light Mode `noroGlass`, aligned Profile/Help dialogs and headers, and unified visual hierarchy across every screen.
-- Includes all **v9.6** adaptive dark glass ink & Home/Dock/Calls shader fixes.
+- **Real Pull-to-Refresh Reload:** pulling down on Home now forces a real `LiveConfig` sync, retries pending cloud messages, restores signed-in cloud chat history, and checks for app updates.
+- Includes all **v9.7** simple Admin Panel redesign, separate admin-only update channel, and calmer app-wide Liquid Glass.
 
 ---
 
 ## How to Install
-1. Download **Noro-9.7-Live.apk** from the [Releases](https://github.com/raoprime/noro/releases/latest) page.
+1. Download **Noro-9.8-Live.apk** from the [Releases](https://github.com/raoprime/noro/releases/latest) page.
 2. Open the downloaded file on your Android device and allow **Install unknown apps** if prompted.
 3. Future updates arrive automatically inside the app.
 
