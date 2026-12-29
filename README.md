@@ -8,32 +8,32 @@
 [![Platform](https://img.shields.io/badge/Platform-Android%208.0%2B-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://github.com/raoprime/noro/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/raoprime/noro/total?style=for-the-badge)](https://github.com/raoprime/noro/releases)
 
-**[Download Noro v9.3 (APK)](https://github.com/raoprime/noro/releases/download/v9.3/Noro-9.3-Live.apk)**
+**[Download Noro v9.4 (APK)](https://github.com/raoprime/noro/releases/download/v9.4/Noro-9.4-Live.apk)**
 
 </div>
 
 ---
 
-## Latest Release — v9.3
+## Latest Release — v9.4
 
 | Field | Value |
 | --- | --- |
-| **Version** | 9.3 (ersionCode 132) |
-| **File** | Noro-9.3-Live.apk |
-| **Size** | $sizeMb MB |
+| **Version** | 9.4 (`versionCode 133`) |
+| **File** | `Noro-9.4-Live.apk` |
+| **Size** | 25.4 MB |
 | **Android** | 8.0+ (API 26+) |
-| **SHA-256** | $sha |
+| **SHA-256** | `9A328AD40B710C468DEA75D78B0B74824773CBA4B679905EE0BE27EB4BE3C96F` |
 
 ### What's New
-- **Crash Fix:** eliminated pow(negative, 2.) and pow(0., y) undefined GPU math in the HOME_OPTICS AGSL shader, added zero-size drawWithCache guards, and wrapped RuntimeShader draw calls safely.
-- **Standardized Chat Header Glass:** unified the floating conversation header capsule onto the shared 
-oroGlass system matching Profile, Settings, Calls, and Home.
-- Includes all **v9.2** iOS 26 Liquid Glass refinements, **v9.1** Glass Reflection toggle, **v8.8** sticky live preview & automatic updates, and **v8.7** liquid droplet sliders.
+- **Live Admin Hub Metrics:** clean, fast panel powered by real Firestore collections — live user counts (searchable with block/unblock), active support/feedback tickets (with 1-tap resolve), and live Remote Config status.
+- **Background Execution & Permissions:** added persisted `JobScheduler` periodic sync, boot/update receiver, and live permission checks in **Notifications & sync** and **App updates** for notifications, unrestricted battery, background data, and silent update installs.
+- **Unified Home Tab Typography:** matched `Persona` row names to the bold weight used in `Rooms`.
+- Includes all **v9.3** crash fixes & standardized chat header glass, **v9.2** iOS 26 Liquid Glass refinements, **v9.1** glass reflection toggle, and **v8.8** live appearance preview & auto-updates.
 
 ---
 
 ## How to Install
-1. Download **Noro-9.3-Live.apk** from the [Releases](https://github.com/raoprime/noro/releases/latest) page.
+1. Download **Noro-9.4-Live.apk** from the [Releases](https://github.com/raoprime/noro/releases/latest) page.
 2. Open the downloaded file on your Android device and allow **Install unknown apps** if prompted.
 3. Future updates arrive automatically inside the app.
 
