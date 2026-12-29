@@ -8,32 +8,31 @@
 [![Platform](https://img.shields.io/badge/Platform-Android%208.0%2B-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://github.com/raoprime/noro/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/raoprime/noro/total?style=for-the-badge)](https://github.com/raoprime/noro/releases)
 
-**[Download Noro v8.5 (APK)](https://github.com/raoprime/noro/releases/download/v8.5/Noro-8.5-Live.apk)**
+**[Download Noro v8.6 (APK)](https://github.com/raoprime/noro/releases/download/v8.6/Noro-8.6-Live.apk)**
 
 </div>
 
 ---
 
-## Latest Release — v8.5
+## Latest Release — v8.6
 
 | Field | Value |
 | --- | --- |
-| **Version** | 8.5 (ersionCode 124) |
-| **File** | Noro-8.5-Live.apk |
+| **Version** | 8.6 (ersionCode 125) |
+| **File** | Noro-8.6-Live.apk |
 | **Size** | $sizeMb MB |
 | **Android** | 8.0+ (API 26+) |
 | **SHA-256** | $sha |
 
 ### What's New
-- **Calls screen rebuilt to match Home:** same vivid raw wallpaper, real optical AGSL glass (New call, options, Virtual Mode, Filter), and fluid spring press physics.
-- **Open-canvas history:** removed nested card boxes and redundant badges for clean rows with tabular timestamps and subtle inset dividers.
-- **Unified Rounded icons & pull-to-refresh** across Calls and its bottom sheets (Filter, Call details, Virtual Mode, New call).
-- Includes all **v8.4** live Liquid Glass intensity improvements (0%–100% live drag preview).
+- **Liquid Aurora Ask Bar:** replaced the flat rotating border line (which cut across the left side) with a real SDF-locked liquid aurora glow that wraps seamlessly around the + circle, stretchable neck, and full bar.
+- **Calls screen polish (from v8.5):** vivid raw wallpaper, real optical glass controls, open-canvas history rows, Rounded icons, and pull-to-refresh.
+- **Live Glass intensity slider (from v8.4):** 0%–100% live drag preview across the app.
 
 ---
 
 ## How to Install
-1. Download **Noro-8.5-Live.apk** from the [Releases](https://github.com/raoprime/noro/releases/latest) page.
+1. Download **Noro-8.6-Live.apk** from the [Releases](https://github.com/raoprime/noro/releases/latest) page.
 2. Open the downloaded file on your Android device and allow **Install unknown apps** if prompted.
 3. Future updates arrive automatically inside the app.
 
