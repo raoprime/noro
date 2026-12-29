@@ -8,32 +8,32 @@
 [![Platform](https://img.shields.io/badge/Platform-Android%208.0%2B-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://github.com/raoprime/noro/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/raoprime/noro/total?style=for-the-badge)](https://github.com/raoprime/noro/releases)
 
-**[Download Noro v9.2 (APK)](https://github.com/raoprime/noro/releases/download/v9.2/Noro-9.2-Live.apk)**
+**[Download Noro v9.3 (APK)](https://github.com/raoprime/noro/releases/download/v9.3/Noro-9.3-Live.apk)**
 
 </div>
 
 ---
 
-## Latest Release — v9.2
+## Latest Release — v9.3
 
 | Field | Value |
 | --- | --- |
-| **Version** | 9.2 (ersionCode 131) |
-| **File** | Noro-9.2-Live.apk |
+| **Version** | 9.3 (ersionCode 132) |
+| **File** | Noro-9.3-Live.apk |
 | **Size** | $sizeMb MB |
 | **Android** | 8.0+ (API 26+) |
 | **SHA-256** | $sha |
 
 ### What's New
-- **iOS 26 Liquid Glass Refinement:** clearer, calmer glass center with edge lensing/magnification, reduced milky veil, colorless adaptive tint, and strict directional specular rims (no solid uniform white border).
-- **Unified Text & Icon Hierarchy:** consistent active/inactive/placeholder ink across Rooms | Persona, Ask anything..., and bottom Home | Calls Dock.
-- **Zero Glass-on-Glass:** cleaned nested glass inside Settings cards and aligned the **Profile** screen onto the exact same vivid wallpaper + single-layer crystal glass system.
-- Includes **v9.1** Apple-style Glass Reflection toggle, **v9.0** crash hotfix, **v8.8** live preview & automatic updates, **v8.7** liquid droplet sliders, and **v8.6** SDF-locked aurora Ask Bar.
+- **Crash Fix:** eliminated pow(negative, 2.) and pow(0., y) undefined GPU math in the HOME_OPTICS AGSL shader, added zero-size drawWithCache guards, and wrapped RuntimeShader draw calls safely.
+- **Standardized Chat Header Glass:** unified the floating conversation header capsule onto the shared 
+oroGlass system matching Profile, Settings, Calls, and Home.
+- Includes all **v9.2** iOS 26 Liquid Glass refinements, **v9.1** Glass Reflection toggle, **v8.8** sticky live preview & automatic updates, and **v8.7** liquid droplet sliders.
 
 ---
 
 ## How to Install
-1. Download **Noro-9.2-Live.apk** from the [Releases](https://github.com/raoprime/noro/releases/latest) page.
+1. Download **Noro-9.3-Live.apk** from the [Releases](https://github.com/raoprime/noro/releases/latest) page.
 2. Open the downloaded file on your Android device and allow **Install unknown apps** if prompted.
 3. Future updates arrive automatically inside the app.
 
