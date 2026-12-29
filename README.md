@@ -8,32 +8,32 @@
 [![Platform](https://img.shields.io/badge/Platform-Android%208.0%2B-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://github.com/raoprime/noro/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/raoprime/noro/total?style=for-the-badge)](https://github.com/raoprime/noro/releases)
 
-**[Download Noro v9.6 (APK)](https://github.com/raoprime/noro/releases/download/v9.6/Noro-9.6-Live.apk)**
+**[Download Noro v9.7 (APK)](https://github.com/raoprime/noro/releases/download/v9.7/Noro-9.7-Live.apk)**
 
 </div>
 
 ---
 
-## Latest Release — v9.6
+## Latest Release — v9.7
 
 | Field | Value |
 | --- | --- |
-| **Version** | 9.6 (`versionCode 135`) |
-| **File** | `Noro-9.6-Live.apk` |
+| **Version** | 9.7 (`versionCode 136`) |
+| **File** | `Noro-9.7-Live.apk` |
 | **Size** | 25.4 MB |
 | **Android** | 8.0+ (API 26+) |
-| **SHA-256** | `0F22AECBB879113A42E7D531F6568A216B3694615D2A740D7E248A4E5B8568D0` |
+| **SHA-256** | `C20B6E61C9FC25287BDE96684B05380EA803FAAA1009B7BAC0FC63023A59CCC8` |
 
 ### What's New
-- **Adaptive Light/Dark Glass Ink:** fixed white-on-white unreadable controls in Light Mode across Home (Profile, `+`, `Ask anything...`, Mic, `Rooms | Persona`), Dock (`Home` / `Calls`), Calls (`New call`, `Virtual Mode`, `Filter`), and Appearance live preview.
-- **Calm Light Mode Liquid Glass Shader:** eliminated blown-out white glare in `HOME_OPTICS` and `liquidDropletPill` with subtle translucent contrast and delicate edge definition over bright wallpapers.
-- **Theme-Matched Dock Fade:** bottom dock fade now tracks `colors.bodyWash` instead of a fixed sage tint.
-- Includes all **v9.5** unified Liquid Glass screens & Help/Support redesign and **v9.4** live Admin Hub & background sync.
+- **Simple, Friendly Admin Panel:** rebuilt from scratch with clean plain-English sections — live Firestore user counts (search & block/unblock), support tickets (resolve), live remote config status, and a 1-tap Maintenance toggle.
+- **Separate Admin-Only Update Channel:** future Admin Panel updates publish solely to `admin-app.json` for admin accounts without pushing updates to regular users.
+- **Balanced App-Wide Liquid Glass:** removed excessive brightness/glare in Light Mode `noroGlass`, aligned Profile/Help dialogs and headers, and unified visual hierarchy across every screen.
+- Includes all **v9.6** adaptive dark glass ink & Home/Dock/Calls shader fixes.
 
 ---
 
 ## How to Install
-1. Download **Noro-9.6-Live.apk** from the [Releases](https://github.com/raoprime/noro/releases/latest) page.
+1. Download **Noro-9.7-Live.apk** from the [Releases](https://github.com/raoprime/noro/releases/latest) page.
 2. Open the downloaded file on your Android device and allow **Install unknown apps** if prompted.
 3. Future updates arrive automatically inside the app.
 
